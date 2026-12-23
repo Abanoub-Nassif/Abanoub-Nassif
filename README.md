@@ -1,7 +1,11 @@
 <table>
 <tr>
 <td width="300" valign="top">
-<img src="assets/cubes.svg" width="280" alt="Abanoub" />
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="assets/cubes-dark.svg" />
+<source media="(prefers-color-scheme: light)" srcset="assets/cubes-light.svg" />
+<img src="assets/cubes-dark.svg" width="280" alt="Abanoub" />
+</picture>
 </td>
 <td valign="top">
 
