@@ -1,51 +1,33 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-v5-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/hero-v5-light.svg" />
-  <img src="assets/hero-v5-dark.svg" width="100%" alt="Abanoub Nassif — Arabic-first product developer" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-v6-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/hero-v6-light.svg" />
+  <img src="assets/hero-v6-dark.svg" width="100%" alt="Abanoub Nassif — Arabic-first product developer" />
 </picture>
 
-ببني تطبيقات ومنصات عربية كاملة لوحدي — واجهة وباك إند وإصدارات — مصممة للموبايلات المتوسطة والنت الضعيف، وبتشتغل أوفلاين على قد ما أقدر.
-
-I build complete Arabic-first products solo, designed for modest phones and slow internet.
-
-### What I do
-
-| 🎓 Education | 🤝 Communities | 📱 Offline tools |
-|---|---|---|
-| Learning platforms, courses, certificates, code-generated video lessons | Apps real groups use daily: scouts, church, camps, friends | Utilities that respect your device: free, no account, no ads |
-
-### Selected work
-
-- 🎓 **[Abanoub Academy](https://www.youtube.com/@Abanoub-Academy)** — learning platform and YouTube channel: courses, certificates, paths, chat, admin.
-- ⚜️ **[Scouts App](https://github.com/Abanoub-Nassif/scouts-app)** — one Firebase backend powering Android, web, and an iPhone PWA for a real scout group.
-- 🎬 **[Bob Effect](https://github.com/Abanoub-Nassif/bob-effect)** — motion graphics on Android; the engine is being rebuilt in Rust.
-- 🎮 **[Shalla Games](https://github.com/Abanoub-Nassif/shalla-games)** — offline Bluetooth multiplayer. No internet, no servers, just friends in the same room.
-- 👆 **[Bob Swipe](https://github.com/Abanoub-Nassif/bob-swipe)** — fingerprint sensor as a system-wide button, with zero internet permission.
-
-### Stack
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/what-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/what-light.svg" />
+  <img src="assets/what-dark.svg" width="100%" alt="What I do: education, communities, offline tools" />
+</picture>
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,ts,react,nextjs,tailwind,html,css,js,firebase,supabase,rust,git,githubactions&perline=7" alt="Tech stack" />
+<a href="https://www.youtube.com/@Abanoub-Academy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-academy-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/proj-academy-light.svg" /><img src="assets/proj-academy-dark.svg" width="49%" alt="Abanoub Academy" /></picture></a>
+<a href="https://github.com/Abanoub-Nassif/scouts-app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-scouts-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/proj-scouts-light.svg" /><img src="assets/proj-scouts-dark.svg" width="49%" alt="Scouts App" /></picture></a>
+<a href="https://github.com/Abanoub-Nassif/bob-effect"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-bob-effect-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/proj-bob-effect-light.svg" /><img src="assets/proj-bob-effect-dark.svg" width="49%" alt="Bob Effect" /></picture></a>
+<a href="https://github.com/Abanoub-Nassif/shalla-games"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-shalla-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/proj-shalla-light.svg" /><img src="assets/proj-shalla-dark.svg" width="49%" alt="Shalla Games" /></picture></a>
+<a href="https://github.com/Abanoub-Nassif/bob-swipe"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-bob-swipe-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/proj-bob-swipe-light.svg" /><img src="assets/proj-bob-swipe-dark.svg" width="49%" alt="Bob Swipe" /></picture></a>
 
 </div>
 
-<details>
-<summary>📊 GitHub stats</summary>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg" />
+  <img src="assets/stack-dark.svg" width="100%" alt="Stack and languages" />
+</picture>
 
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Abanoub-Nassif&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abanoub-Nassif&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
-
-<img src="https://streak-stats.demolab.com/?user=Abanoub-Nassif&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-
-</div>
-
-</details>
-
-### Find me
-
-[YouTube — Abanoub Academy](https://www.youtube.com/@Abanoub-Academy) · [GitHub](https://github.com/Abanoub-Nassif)
-
-> *Software should speak your language, run on your phone, and respect your connection.*
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg" />
+  <img src="assets/footer-dark.svg" width="100%" alt="Software should speak your language, run on your phone, and respect your connection" />
+</picture>
