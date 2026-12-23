@@ -29,9 +29,9 @@
 <a href="https://github.com/Abanoub-Nassif/bob-swipe"><img src="assets/card-bob-swipe-b.svg" width="720" alt="Bob Swipe — the fingerprint sensor as a system-wide button: short press, double press, long press. Flutter." /></a>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-v3-b-dark.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-v4-b-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="assets/stack-v2-light.svg" />
-  <img src="assets/stack-v3-b-dark.svg" width="720" alt="Stack: React, Next.js, TypeScript, JavaScript, HTML, CSS, Tailwind, Firebase, Supabase, Flutter, Dart, Kotlin, Rust, Git, GitHub Actions. Languages by share of code across my public repos." />
+  <img src="assets/stack-v4-b-dark.svg" width="720" alt="Stack: React, Next.js, TypeScript, JavaScript, HTML, CSS, Tailwind, Firebase, Supabase, Flutter, Dart, Kotlin, Rust, Git, GitHub Actions. Languages by share of code across my public repos." />
 </picture>
 
 <a href="https://abanoub-nassif.vercel.app"><img src="assets/contact-row-website-b.svg" width="720" alt="Website — abanoub-nassif.vercel.app" /></a>
