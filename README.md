@@ -1,31 +1,18 @@
-<table>
-<tr>
-<td width="300" valign="top">
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="assets/cubes-dark.svg" />
-<source media="(prefers-color-scheme: light)" srcset="assets/cubes-light.svg" />
-<img src="assets/cubes-dark.svg" width="280" alt="Abanoub" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg" />
+  <img src="assets/banner-dark.svg" width="100%" alt="Abanoub Nassif — Arabic-first product developer" />
 </picture>
-</td>
-<td valign="top">
 
-## Abanoub Nassif
+### شغل حالي · Currently
 
-ببني تطبيقات ومنصات عربية، أغلبها للموبايلات المتوسطة والنت الضعيف.
+- 🎓 **[Abanoub Academy](https://www.youtube.com/@Abanoub-Academy)** — منصة تعليم وقناة فيديوهات بالعربي
+- ⚜️ **[Scouts App](https://github.com/Abanoub-Nassif/scouts-app)** — تطبيق كشافة مارمينا وأبي سيفين
+- 🎬 **[Bob Effect](https://github.com/Abanoub-Nassif/bob-effect)** — موشن جرافيك على أندرويد
+- 🎮 **[Shalla Games](https://github.com/Abanoub-Nassif/shalla-games)** — ألعاب أوفلاين بالبلوتوث
 
-I build Arabic-first apps and platforms, mostly for modest phones and slow internet.
+### بستخدم · Stack
 
-**شغل حالي / Currently**
-- 🎓 [Abanoub Academy](https://www.youtube.com/@Abanoub-Academy) — منصة تعليم وقناة فيديوهات
-- ⚜️ [Scouts App](https://github.com/Abanoub-Nassif/scouts-app) — تطبيق كشافة مارمينا وأبي سيفين
-- 🎬 [Bob Effect](https://github.com/Abanoub-Nassif/bob-effect) — موشن جرافيك على أندرويد
-
-**بستخدم / I use**
-
-Flutter · Dart · Kotlin · Next.js · TypeScript · Firebase · Rust
+Flutter · Dart · Kotlin · Next.js · TypeScript · Firebase · Rust · GitHub Actions
 
 أغلب تطبيقاتي مجانية، من غير حساب ومن غير إعلانات، وبتشتغل أوفلاين على قد ما أقدر.
-
-</td>
-</tr>
-</table>
