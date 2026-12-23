@@ -4,11 +4,7 @@
   <img src="assets/hero-v6-dark.svg" width="720" alt="Abanoub Nassif — Arabic-first product developer. I build complete Arabic products, from idea to release." />
 </picture>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/about-b-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/about-light.svg" />
-  <img src="assets/about-b-dark.svg" width="720" alt="About: frontend developer working with React, Next.js and TypeScript. I build Arabic-first web products end to end — idea, interface and deployment. Egypt, open to work." />
-</picture>
+<img src="assets/about-b-dark.svg" width="720" alt="About: frontend developer working with React, Next.js and TypeScript. I build Arabic-first web products end to end — idea, interface and deployment. Egypt, open to work." />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/what-dark.svg" />
@@ -25,11 +21,7 @@
 
 
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-v4-b-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/stack-v2-light.svg" />
-  <img src="assets/stack-v4-b-dark.svg" width="720" alt="Stack: React, Next.js, TypeScript, JavaScript, HTML, CSS, Tailwind, Firebase, Supabase, Flutter, Dart, Kotlin, Rust, Git, GitHub Actions. Languages by share of code across my public repos." />
-</picture>
+<img src="assets/stack-v4-b-dark.svg" width="720" alt="Stack: React, Next.js, TypeScript, JavaScript, HTML, CSS, Tailwind, Firebase, Supabase, Flutter, Dart, Kotlin, Rust, Git, GitHub Actions. Languages by share of code across my public repos." />
 
 <a href="https://abanoub-nassif.vercel.app"><img src="assets/contact-row-website-b.svg" width="720" alt="Website — abanoub-nassif.vercel.app" /></a>
 
