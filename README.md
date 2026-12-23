@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-v3-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/banner-v3-light.svg" />
-  <img src="assets/banner-v3-dark.svg" width="100%" alt="Abanoub Nassif — Arabic-first product developer" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-v4-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner-v4-light.svg" />
+  <img src="assets/banner-v4-dark.svg" width="100%" alt="Abanoub Nassif — Arabic-first product developer" />
 </picture>
 
 ### شغل حالي · Currently
