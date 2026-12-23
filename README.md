@@ -70,11 +70,6 @@ const abanoub = {
 
 <img src="https://streak-stats.demolab.com/?user=Abanoub-Nassif&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Abanoub-Nassif/Abanoub-Nassif/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Abanoub-Nassif/Abanoub-Nassif/output/github-snake.svg" />
-  <img src="https://raw.githubusercontent.com/Abanoub-Nassif/Abanoub-Nassif/output/github-snake-dark.svg" alt="Contribution snake" />
-</picture>
 
 </div>
 
