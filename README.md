@@ -1,3 +1,10 @@
+<table>
+<tr>
+<td width="300" valign="top">
+<img src="assets/cubes.svg" width="280" alt="Abanoub" />
+</td>
+<td valign="top">
+
 ## Abanoub Nassif
 
 ببني تطبيقات ومنصات عربية، أغلبها للموبايلات المتوسطة والنت الضعيف.
@@ -10,6 +17,11 @@ I build Arabic-first apps and platforms, mostly for modest phones and slow inter
 - 🎬 [Bob Effect](https://github.com/Abanoub-Nassif/bob-effect) — موشن جرافيك على أندرويد
 
 **بستخدم / I use**
+
 Flutter · Dart · Kotlin · Next.js · TypeScript · Firebase · Rust
 
 أغلب تطبيقاتي مجانية، من غير حساب ومن غير إعلانات، وبتشتغل أوفلاين على قد ما أقدر.
+
+</td>
+</tr>
+</table>
