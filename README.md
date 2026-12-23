@@ -16,17 +16,14 @@
   <img src="assets/what-dark.svg" width="720" alt="What I do: education platforms and courses, community apps real groups use daily, and offline tools with no account and no ads." />
 </picture>
 
-<a href="https://bob-courses.vercel.app/"><img src="assets/card-academy-b.svg" width="720" alt="Abanoub Academy — free courses platform: 28 courses, 1,582 lessons, certificates and an AI assistant. Next.js, Firebase, Vercel." /></a>
+<img src="assets/projects-grid-d.svg" width="720" alt="Projects: Abanoub Academy (free courses platform, Next.js and Firebase), Portfolio (Arabic-first site, Next.js on Vercel), Scouts App (website, PWA and Android, Flutter and Firebase), Bob Effect (motion graphics on Android, Rust), Shalla Games (offline games over Bluetooth, Flutter), Bob Swipe (fingerprint sensor as a button, Flutter and Android)." />
 
-<a href="https://abanoub-nassif.vercel.app/"><img src="assets/card-portfolio-b.svg" width="720" alt="Portfolio — my own Arabic-first dark site, built to load fast and shipped on Vercel." /></a>
+<sub>[Abanoub Academy](https://bob-courses.vercel.app/) · [Portfolio](https://abanoub-nassif.vercel.app/) · [Scouts App](https://marmina-abisefin-scouts.vercel.app/) · [Bob Effect](https://github.com/Abanoub-Nassif/bob-effect) · [Shalla Games](https://github.com/Abanoub-Nassif/shalla-games) · [Bob Swipe](https://github.com/Abanoub-Nassif/bob-swipe)</sub>
 
-<a href="https://marmina-abisefin-scouts.vercel.app/"><img src="assets/card-scouts-b.svg" width="720" alt="Scouts App — website, iPhone PWA and Android app for a real scout group. Flutter, Firebase." /></a>
 
-<a href="https://github.com/Abanoub-Nassif/bob-effect"><img src="assets/card-bob-effect-b.svg" width="720" alt="Bob Effect — motion graphics on Android: layers, text, 3D objects and effects. Rust." /></a>
 
-<a href="https://github.com/Abanoub-Nassif/shalla-games"><img src="assets/card-shalla-b.svg" width="720" alt="Shalla Games — offline multiplayer games over Bluetooth: chess and more, no server and no internet. Flutter." /></a>
 
-<a href="https://github.com/Abanoub-Nassif/bob-swipe"><img src="assets/card-bob-swipe-b.svg" width="720" alt="Bob Swipe — the fingerprint sensor as a system-wide button: short press, double press, long press. Flutter." /></a>
+
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stack-v4-b-dark.svg" />
