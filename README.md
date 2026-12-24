@@ -8,7 +8,7 @@
 
 <a href="https://github.com/Abanoub-Nassif/shalla-games"><img src="assets/card-shalla-g.svg" width="352" alt="Shalla Games — offline multiplayer games over Bluetooth. Flutter, Bluetooth." /></a> <a href="https://github.com/Abanoub-Nassif/bob-swipe"><img src="assets/card-bob-swipe-g.svg" width="352" alt="Bob Swipe — the fingerprint sensor as a system-wide button. Flutter, Android." /></a>
 
-<img src="assets/stack-d.svg" width="720" alt="Stack: React, Next.js, TypeScript, JavaScript, Tailwind, HTML/CSS, Firebase, Supabase, Flutter, Dart, Kotlin, Rust, Git, Actions." />
+<img src="assets/stack-e.svg" width="720" alt="Stack: React, Next.js, TypeScript, JavaScript, Tailwind, HTML/CSS, Firebase, Supabase, Flutter, Dart, Kotlin, Rust, Git, Actions." />
 
 <a href="https://abanoub-nassif.vercel.app/"><img src="assets/contact-website-g.svg" width="352" alt="Website — abanoub-nassif.vercel.app" /></a> <a href="https://linkedin.com/in/abanoub-nassif-248a90351"><img src="assets/contact-linkedin-g.svg" width="352" alt="LinkedIn — in/abanoub-nassif" /></a>
 
